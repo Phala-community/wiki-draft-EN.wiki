@@ -158,7 +158,7 @@ If it shows the phrase below, there might be something wrong and please contact 
 ### 1. How do I know if my computer supports SGX?
 We create a LIST of CPUs that support SGX settings for you, so if your device is on the list, you can participate in this activity. If any doubt, you can ask our staff.
 
-### 2. How to check the chip on my computer? 怎么查看自己电脑的芯片？
+### 2. How to check the chip on my computer? 
 
 [desktop] -- [my computer] -- right click -- [Properties]
 
