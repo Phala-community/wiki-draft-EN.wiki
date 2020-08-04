@@ -1,3 +1,47 @@
+## v0.2.5 08-02-2020
+### Highlights
+
+1. The number of Testnet Rorschach nodes has been stable around 1100 for a long time🚀, which is unexpected success and stability that makes us more grateful for the community's support to Phala.
+
+2. On Jul 28, Marvin gave an presentation about Phala's concept and the value of privacy protection on AMA with Bibox🤘. Phala is getting increasingly popular oversea ~
+
+3. Translated and published ***[Avalanche and Polkadot](https://hackmd.io/@gavwood/HJrgddTxD)*** by Gavin Wood, which is viewed more than 1100 times on Wechat official account and gains over 600 likes on Bihu. More than 100,000 people read this article 📢. 
+
+4. Set ETH address to claim the KSM stakedrop reward: https://stakedrop.phala.network/#/stakedrop/setethaddress 
+
+### Development
+
+1. Reward-claiming contract of Stakedrop on ETH
+
+2. Upgraded Substrate RC5
+
+3. Implemented the performance test of PoC-3 miner end
+
+4. Upgraded the reward distribution script of PHA ERC20
+
+5. Upgraded the backend of PoC-2 Dashboard
+
+6. Developing:
+
+    - End-to-end integration of Stakedrop Claim contract 
+    - Validation of Libra lightweight nodes in confidential contract
+    - Research of Parachain / Cumulus 
+    - Token economic design in PoC-3
+
+### Community
+
+- **Global Community:** Chinese 5,845 (-141) | [English](https://t.me/phalanetwork) 1,676 (+363) | [Russian](https://t.me/PhalaRussian) 145 (+8) | [Italian](https://t.me/phalaitalia) 45 (+0) | [Traditional Chinese](https://t.me/phalafaucetCN) 44
+- **Global Followers:** Wechat official account 6,431 (+65) | [Twitter](https://twitter.com/PhalaNetwork) 4,078 (+257)
+
+- **Activity:**
+  - Online AMA with Bibox
+  - Celebrating "1,000 nodes on testnet", 1,000 PHA for 50 person: https://twitter.com/Bibox365/status/1287928423411679232
+
+- **Content:**
+  - Translated & published ***[Avalanche and Polkadot](https://hackmd.io/@gavwood/HJrgddTxD)*** 
+  - Edited & published commemorative and celebrating video for "1,000 nodes on testnet" (internationl version): https://twitter.com/PhalaNetwork/status/1288163243119136768
+
+
 ## v0.2.4 07-26-2020
 ### Highlights
 
