@@ -133,3 +133,51 @@ The Ministry of Foreign Affairs will privatize a complete set of Baidu Translati
 - The second is to forget about smart services with high accuracy. Because once the content is on the cloud, it leaks. So the effect is compromised: try to think of the offline maps before and Google Map for now, then you can see how much the difference is.
 
 So what do you do with the trust computation? And just almost the same example: Baidu will run the translate engine code through the TEE cluster, and training data can be encrypted and deployed in the external. Every translation requested by the Foreign Ministry is output through TEE's cluster, ensuring that Baidu does not know what the client's request contains, so that everyone is satisfied.
+
+## How to solve the problem of using shared but confidential data between companies in three technical ways?
+
+There are many technologies for privacy protection, and each has its scope. So I would like to propose a simple framework first, to make a classification of specific problems.
+
+In the first and simplest case, the partners want to share their data without revealing any information to others, in which case it's just common encryption.
+
+In the second case, the partners still share the data and they want others to know nothing except the characteristics of the data. In this case, zero-knowledge proof can solve the problem. For example, when using Zcash, the recipients and senders know the amount of the transaction, which they don't want others to know. At the same time, to make sure the transaction is legitimate, it needs to prove to the network that the money actually exists and has not been spent.
+
+The third is more complex, with participants unwilling to share the data and less willing to let others see it, but wanting to show some of the characteristics of the data. This situation describes a classic secure multi-party computing problem that TEE and MPC can solve.
+
+In fact, many situations suit for this. Several Internet advertising firms, for example, each have some data on their users' behaviour. If they integrate the data, ads will be much more accurate, however, the business data is too sensitive to share with each other. This is where a technology is needed, "the participants don't want to share data with each other," but want to be able to use data from multiple sources to compute.
+
+To sum it up: when members can share data and do not need to disclose information, common encryption. When data can be shared among members and only data characteristics need to be disclosed, zero-knowledge proof can be used. TEE and MPC can be used when data cannot be shared among members and data characteristics need to be exposed.
+
+Back to the question. The first problem, the joint use of data between multiple companies, is to consider whether companies are willing to share data. If so, the zero-knowledge proof is an alternative; otherwise, TEE or MPC is required.
+
+## If we need to make the Sogou input method not gain any user privacy, and achieve the same function as now, how? Maskbook became a hit last year. What do you think of this "light mode" of privacy application?
+
+How to use Sogou input method and protect privacy? The experience improvement of input method comes from two kinds of data: a large amount of fresh corpus and users' personal habits. In this situation, users and users, and users and Sogou are unwilling to share data with each other, and they want to use the data of all parties to improve the algorithm model. So this is a secure multi-party computation problem that can be solved by TEE and MPC.
+
+The interesting thing about this problem, however, is that a slight concession to confidentiality can make the solution much cheaper in a clever way. The algorithm model is trained, but the process of updating the model does not necessarily require the original data. In other words, it's possible to make a series of transformations of users' data so that it no longer contains privacy, but it's still able to update the model. This algorithm is called federated learning, which is a privacy protection scheme for deep learning. Under this algorithm, model and update data can be fully exposed. Among them, the transformation step of updating data can adopt a mathematical method or TEE, MPC.
+
+"Light mode" is amazing, with the most direct way to solve the most urgent problems, in order to attract users. I think incremental development is a universal law, not just for privacy protection, but for the entire Internet industry. Blockchain practitioners must be aware of the reality that we are still in the early stages of blockchain and Web3.0, or maybe we even didn't get there. Users who are used to the Web2.0 experience will not adapt to Web3.0 overnight. It's the same with privacy protection. We have the most advanced technology, but in order to make the most of it, we have to go back to the product. Maskbook is a good entry point to guide Web2.0 users into the Web3.0 ecosystem from the user side. Personally, I suggest starting from the company side and gradually opening up the market of privacy protection. Once users are generally on board, more radical and thorough solutions can begin to show their capabilities.
+
+## How does private computing help users have their own data?
+
+First of all, more than 99.999% of the current user data is not on-chain, it is off-chain. So the question becomes: How can we help Internet users around the world protect their private data?
+
+As we all know, the reason the Internet has been able to flourish and create so many smart services is that everyone's every move is reported to Internet companies through buried points. Companies can merge, acquire, and resell their data, so giants like BAT and FLAG can make the most efficient insights and business decisions.
+
+So how do you change that? We want to start by tracking the buried point content and make the world a better place one step at a time. We want to be able to provide access to a low cost, Google Analytics-like analysis tool, which is able to help developers and enterprise to analyze product data under the premise to protect the privacy of users. And anyone after authorized can analyze confidential data in the long tail. This product is called Web3 Analytics (the following abbreviation W3A).
+
+We designed this product from the perspective of data rights, and finally formed the tripartite of powers:
+
+- Data ownership: physically ensure that data ownership only belongs to the user, and the key is to protect privacy
+- Data computing power: The computing power is enforced by the licensing system through blockchain security, and therefore belongs to the confidential smart contract (the purpose of Phala network is to run the confidential smart contract).
+- Data usage rights: transferred by the authority system. The user authorizes the developer, and the third party can use the authorized part
+
+Numerous blockchain projects boast that they can "break the data island", which makes me tedious. And as you can see, how do we implement that?
+
+- First, W3A provides Web and mobile SDK: a website owner can access the W3A SDK and track buried point content through end-to-end encryption. Here's the guarantee: the private key is only owned by the user and the TEE miner device, and neither the developer nor we can decrypt the data
+- Second, decentralize user data management: Users can enter the W3A console to manage data and its access rights with his private key signature. He can delete and download all his data
+- Third, to the third party who wants to use the data: he can submit for Phala network confidential smart contracts through the templated W3A contract or a custom SQL. These computing contracts will check whether the user authorizes with the private key signature. If completed, the analysis program can finish data analysis in the TEE, and showed the result data to the developer. In this process, no one can see the data, but  the whole process and data are trusted
+
+So one might ask, does integrating W3A require complex development?
+
+The answer is no, just embed a few lines of code into an existing application, and our confidential contract will do the rest. It's as simple as integrating Google Analytics. We will provide a personal data management App for users and a data analysis backend for developers.
