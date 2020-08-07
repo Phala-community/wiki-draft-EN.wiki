@@ -181,3 +181,30 @@ Numerous blockchain projects boast that they can "break the data island", which 
 So one might ask, does integrating W3A require complex development?
 
 The answer is no, just embed a few lines of code into an existing application, and our confidential contract will do the rest. It's as simple as integrating Google Analytics. We will provide a personal data management App for users and a data analysis backend for developers.
+
+## What technical schemes do you have when it comes to the storage in the trusted computing process?
+
+- The first is the end-to-end encryption, which is very mature and I won't mention too much.
+- The second is the encrypted data, which we will implement in three ways:
+  - By default, we use decentralized storage agreements, such as Filecoin, Sia and so on. Or even we choose a few strategic partnership agreements, such as Crust, a decentralized storage scheme that optimize the proof of space and time using TEE.
+  - And we also support users to choose where to store the data by themselves. Some people just want centralized storage. In this case, we will identify it so that those who use the data will also notice its specialty.
+
+## Assume that I am a smart contract developer on ETH and want to integrate your privacy computing capacity, what do I need to do? Do I modify the codes directly or re-deploy it on another platform?
+
+We have two ways to implement it.
+
+If you don't want to completely migrate from Ethereum, you can call Phala through the bridge contract on ETH. Developers only need to deploy a confidential contract on the Phala chain to implement their core business. Through the cross-chain data, we can allow two-way calls from ETH to Phala, which can not only realize the confidentiality of Phala, but also reuse the rich ecology on ETH.
+
+Complete migration can perform better. Phala supports WASM smart contracts and any language that supports WASM can be used to develop Phala contracts. In particular, for the existing Solidity code, the compiler can be used to automatically migrate the code from Solidity to WASM.
+
+## In the ideal data privacy scheme, there will be a variety of data privacy protection. From the perspective of design, how do we extend the design of the data privacy for apps?
+
+Now there are various techniques that can implement different degrees of privacy protection. They are often divided into three generations:
+
+- The typical representatives of the first-generation technology are Zcash and Monero. They have achieved transaction privacy protection through technologies such as zero-knowledge proof, ring signature, and confidential transaction. An outstanding feature is that their technology can protect the transaction privacy of native currencies.
+- The typical representative of the second-generation technology is Aztec, a privacy protocol on Ethereum, which uses a technology similar to Zcash and can protect transaction privacy for any ERC20 token. The second-generation technology is an extension of the first-generation, but they can only protect transaction privacy. If it involves Turing-complete smart contracts, they can't do anything.
+- In the third generation of technology, we hope to expand the concept of 'privacy protection' to 'confidential protection'. Privacy not only refers to the user's transaction privacy, but also protects any confidential data in the smart contract from being leaked. With the current smart contract technology, all data must be fully disclosed, and we hope that the 'Confidential Smart Contract' can be the same as Ethereum's Turing complete smart contract, which can perform general computations without exposing confidential data.
+
+At present, confidential smart contract technology can be realized through multi-party computing (MPC) and trusted execution environment (TEE). The former is based on pure cryptographic techniques such as homomorphic encryption and zero-knowledge proof, does not rely on hardware, and can be efficiently applied in some specific fields, such as verifying random numbers, generating distributed keys, etc., but there is an average of one million times of the performance loss in general computing. The latter is based on trusted computing hardware (mainly Intel CPU), but it can already implement general-purpose computing efficiently.
+
+Phala Network chose a trusted computing solution and is committed to implementing a universal Turing-complete smart contract that protects confidential data.
