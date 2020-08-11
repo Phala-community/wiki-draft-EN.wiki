@@ -1,3 +1,38 @@
+## v0.2.6 08-09-2020
+### Highlights
+
+- The number of Testnet Rorschach full-nodes keeps 1000+, and the gatekeeper node is stable at 100+
+- After three months of lock-up, the Stakedrop event came to an end. ETH addresses are now supported and can be used to claim PHA airdrop after 15th Aug
+- After the launch of Polkadot parachain testnet [Rococo](https://polkadot.network/introducing-rococo-polkadots-parachain-testnet/amp/?__twitter_impression=true), Phala deployed the parachain test as soon as possible. We will synchronize the mainnet to access the cross-chain after the launch of Kusama parachain module
+- Translated and published [Strong and Weak Technologies](https://cdixon.org/2019/01/08/strong-and-weak-technologies)
+
+### Development
+
+- Completed the research of Cumulus and ran Parachain on the local testnet successfully
+- Upgraded the PoC-2 privacy contract and optimized the API function
+- Reconstructed the frontend component of the dark wallet
+- The bound account can be viewed on Stakedrop
+- Basically determine the high-performance state encryption scheme
+- Developing:
+  - The online heartbeat signal of PoC-3 TEE
+  - Integrate Parachain Cumulus Runtime
+  - The authority of PoC-3 TEE and the Token design
+  - Validation of Libra lightweight nodes in confidential contract
+
+### Community
+
+- **Global Community:** Chinese 5,861 (+16) | [English](https://t.me/phalanetwork) 1,754 (+78) | [Russian](https://t.me/PhalaRussian) 150 (+5) | [Italian](https://t.me/phalaitalia) 50 (+5) | [Traditional Chinese](https://t.me/phalafaucetCN) 47 (+3) | [Bengal](https://t.me/phalabangladesh) 1,388
+- **Global Followers:** Wechat official account 6,627 (+196) | [Twitter](https://twitter.com/PhalaNetwork) 4,261 (+174)
+- Released the Chinese and overseas [Watchman Program](https://medium.com/phala-network/phala-watchman-program-building-a-web3-0-trustless-world-with-phala-36900be308c4), which enables the watchman to choose directions according to their schedules and preferences and apply for the reward 
+- Translated and published [On-chain Privacy Protection: Never Absent](https://medium.com/phala-network/on-chain-privacy-protection-never-absent-5e1d8abab0c0) as a science popularization article of blockchain technology evolution
+- Prepare for the 
+- Overseas communities voluntarily produced 3 Articles in Russian and 2 articles in Italian, and newly submitted 3 devices that passed Phala mining test
+
+### Preview
+
+- Next week, Testnet Rorschach will launch the brand-new function "dark wallet", mystical privacy functions for you to experience!
+- Coming celebrations to thank the Phala community for the support and help to maintain the number of nodes stable at 1000+
+
 ## v0.2.5 08-02-2020
 ### Highlights
 
