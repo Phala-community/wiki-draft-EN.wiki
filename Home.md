@@ -31,7 +31,7 @@ TEE Mining <br>
 ### `📗Information`
 [Tech Whitepaper](https://files.phala.network/phala-paper.pdf) <br>
 [Economic Whitepaper](https://files.phala.network/phala-token-economics-en.pdf) <br>
-[Phala Team](https://phala.network/) <br>
+[Phala Team](https://github.com/Phala-community/wiki-draft-EN/wiki/Phala-Network-Contributor) <br>
 [Phala Weekly](https://medium.com/phala-network/tagged/updates)<br>
 [Videoes](https://space.bilibili.com/518994760?from=search&seid=14275084505874299272) <br>
 [Guidebook to Motherboard SGX Test](https://github.com/Phala-community/wiki-draft-EN/wiki/A-Guidebook-to-Motherboard-SGX-Test) <br>
