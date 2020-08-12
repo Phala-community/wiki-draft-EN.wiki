@@ -1,0 +1,16 @@
+- [Home](https://github.com/Phala-community/wiki-draft-EN/wiki)
+- Learn
+  - [Tech](https://github.com/Phala-community/wiki-draft-EN/wiki/Phala-Network----Web3.0-Infrastructure-of-Privacy-Protection)
+  - [PHA](https://github.com/Phala-community/wiki-draft-EN/wiki/Phala-Network-Tokens:-PHA)
+  - [Contributor](https://github.com/Phala-community/wiki-draft-EN/wiki/Phala-Network-Contributor)
+  - [Updates](https://github.com/Phala-community/wiki-draft-EN/wiki/Updates-(Phala-Weekly))
+  - [FAQ](https://github.com/Phala-community/wiki-draft-EN/wiki/Frequently-Asked-Questions)
+  - [Questions about Phala](https://github.com/Phala-community/wiki-draft-EN/wiki/Questions-About-Phala-You-Should-Know)
+  - [Glossary](https://github.com/Phala-community/wiki-draft-EN/wiki/Glossary)
+- Product
+  - Testnet
+  - [W3A](https://github.com/Phala-community/wiki-draft-EN/wiki/W3A:-The-Cutting-Edge-of-Polkadot-empowered-Privacy-Protection)
+- Developer docs
+- Community
+  - [Frequently Used Links](https://github.com/Phala-community/wiki-draft-EN/wiki/Frequently-Used-Links)
+  - [The Watchman Program](https://github.com/Phala-community/wiki-draft-EN/wiki/Phala-Watchman-Program)
