@@ -18,7 +18,7 @@ In order not to be affected by Libra's progress, we are also working on another 
 
 ## What are Phala's core advantages over similar products?
 
-At present, all TEE protocols are unable to call between confidential smart contracts. It is also called composability, which is a major prerequisite for the existence of the DeFi ecology on ETH. Through innovative design, Phala makes it possible between contracts and even across chains.
+At present, all TEE protocols are unable to invocate between confidential smart contracts. It is also called composability, which is a major prerequisite for the existence of the DeFi ecology on ETH. Through innovative design, Phala makes it possible between contracts and even across chains.
 
 ## Phala and Polkadot have some similarities in the structure design. Can you explain the design idea in detail?
 Phala is a confidential smart contract for trusted hardware (currently Intel).
@@ -29,7 +29,7 @@ Phala is not Byzantine. We de-trust with trusted hardware guarantees, but hardwa
 
 So we are back to the same problem as bitcoin, and we need to solve both problems with blockchain. The state data is encrypted and stored on chain so that anyone can download it without permission. With the consensus algorithm, each node is in a consistent state.
 
-In addition to data confidentiality, we have two advantages. The first is contract-to-level parallelism, which achieves extremely high performance because, being non-Byzantine, we do not have to implement de-trust by consensus on each node. The second is the natural support for cross-chain. Phala's contracts are executed in parallel, and need to be implemented in conjunction with the interop protocol between smart contracts to call each other. This interop protocol can be used not only between contracts, but also in a variety of cross-chains (bridges in Phala, ICMP protocol for Polkadot, etc.).
+In addition to data confidentiality, we have two advantages. The first is contract-to-level parallelism, which achieves extremely high performance because, being non-Byzantine, we do not have to implement de-trust by consensus on each node. The second is the natural support for cross-chain. Phala's contracts are executed in parallel, and need to be implemented in conjunction with the interop protocol between smart contracts to invocate each other. This interop protocol can be used not only between contracts, but also in a variety of cross-chains (bridges in Phala, ICMP protocol for Polkadot, etc.).
 
 So to summarize, Phala contains a main chain and a trusted hardware miner network that will strive to become a parachain of Polkadot. The contract is executed in parallel on the trusted node, and the developer deploys the bridge and Dapp in the form of a contract over the network. Among them, the main chain provides cross-contract, cross-chain calls, miners provide computing power, and the bridge communicates with the external blockchain.
 
@@ -42,7 +42,7 @@ Phala Network is a general, cross-chain, confidential smart contract platform. W
 In the vision of Web3.0, there are independent decentralized value networks and economic systems, decentralized storage and distribution of content. An important part of this ideal is missing: the mix of technology for complex applications. Let's look at what is needed to implement a complex application:
 
 ### Comparison of technical features
-| Projects      | TEE  | If there is a state <1> | Availability <2> | Contract interoperability<3> | Cross-chain |
+| Projects      | TEE  | Status <1> | Availability <2> | Cross-Contract interoperability<3> | Cross-chain |
 | :------------ | :--: | :--------------: | :--------------: | :--------------------------: | :---------: |
 | Oasis Labs    |  ✓   |        ✓         |        ✓         |              ×               |      ×      |
 | TEEX          |  ✓   |        ×         |        ×         |              ×               |      ×      |
@@ -50,25 +50,26 @@ In the vision of Web3.0, there are independent decentralized value networks and 
 
 Notes:
 
-- If there is a state<1> : stateless contracts only apply to computing tasks that are executed once, because multiple executions cannot be correlated before and after. Typical contracts are stateful: the balance of ERC20 tokens, the DEX position data, the DID, and so on. Stateful contracts can be used commonly.
+- Status <1>：Stateless contracts are only suitable for a one-time execution of computing tasks. Since they cannot associate multiple executions before and after, they are not suitable for general-purpose smart contracts. Typical contracts are stateful: ERC20 token balance, DEX  position data, DID identity information, etc. Stateful contracts are used in various situations.
+- Availability<2>：Means that the execution of the contract is automatic and mandatory, and will not be stalled by the malicious actions of any party (such as not providing the data required by the contract). Availability is one of the basic security guarantees of blockchains such as Ethereum.
+- Cross-contract interoperability<3>：Refers to the invocation and combination between contracts. For reference, 80% of the top 10 contracts on  Ethereum use invocation and combinations of contracts. In DeFi projects, the combination of multiple ERC20 tokens is the most common usage of smart contracts.
 
-- Availability <2>: means that the execution of the contract is automatic and mandatory, and will not be prevented by the malicious actions of either party (such as not providing the data required by the contract). Availability is one of the basic security guarantees for blockchains such as Ethereum.
 
-- Contract interoperability <3>: refers to the mutual calls and combination between contracts. As a reference, 80% of the Top10 contracts on ETH used contract calls and combinations. In the DeFi project, a combination of several ERC20 tokens is most common for the use of smart contracts.
 
-### Comparison of product features
-| Projects      | Provide smart contracts to other chains | Run confidential smart contracts | Build complex applications <1> |
-| ------------- | :-------------------------------------: | :------------------------------: | :----------------------------: |
-| Oasis Labs    |                    ×                    |                ✓                 |               ×                |
-| TEEX          |                    ✓                    |                ×                 |               ×                |
-| Phala Network |                    ✓                    |                ✓                 |               ✓                |
+#### Product Features
 
-Notes:
-- Build complex applications <1>: A complex application is one that USES more than one of the following services
+| Project       | Provide confidential contracts to other chains | Run confidential smart contracts | Build complex applications<1> |
+| ------------- | ---------------------------------------------- | -------------------------------- | ----------------------------- |
+| Oasis Labs    | ×                                              | ✓                                | ×                             |
+| TEEX          | ✓                                              | ×                                | ×                             |
+| Phala Network | ✓                                              | ✓                                | ✓                             |
 
-  - More than one contract interoperates
-  - Joint calculation of confidential data
-  - Contracts interoperate across chains
+Notes：
+
+- Build complex applications<1>：Complex applications are applications  that use any or more than one of the following services
+  - Interoperability between more than one contract
+  - Joint computation of confidential data
+  - Contract cross-chain interoperability
 
 # Technology
 ## How does Phala work, in less technical expression?
@@ -94,7 +95,7 @@ Privacy protection is a progressive development process. Starting at the legisla
 
 In the era of big data, we have seen the explosive growth of data, but the preservation of data is purely dependent on the credit of large companies. The reason behind this is that the data is so easily copied that users themselves cannot keep it safe.
 
-There is a famous idea called Murphy's Law, which means that if there are two or more ways to do something, and one of them will cause a disaster, someone will definitely choose it. So it actually means: if something has the possibility of going bad, no matter how small the possibility is, it will always happen.
+There is a famous idea called Murphy's Law, which means that if there are two or more ways to do something, someone will definitely choose the one that will cause a disaster. So it actually means: if something has the possibility of going bad, no matter how small the possibility is, it will always happen.
 
 Therefore, we may notice the following phenomenon:
 
@@ -144,7 +145,7 @@ In the second case, the partners still share the data and they want others to kn
 
 The third is more complex, with participants unwilling to share the data and less willing to let others see it, but wanting to show some of the characteristics of the data. This situation describes a classic secure multi-party computing problem that TEE and MPC can solve.
 
-In fact, many situations suit for this. Several Internet advertising firms, for example, each have some data on their users' behaviour. If they integrate the data, ads will be much more accurate, however, the business data is too sensitive to share with each other. This is where a technology is needed, "the participants don't want to share data with each other," but want to be able to use data from multiple sources to compute.
+In fact, many situations suit for this. Several Internet advertising firms, for example, each have some data on their users' behavior. If they integrate the data, ads will be much more accurate, however, the business data is too sensitive to share with each other. This is where technology is needed, "the participants don't want to share data with each other," but want to be able to use data from multiple sources to compute.
 
 To sum it up: when members can share data and do not need to disclose information, common encryption. When data can be shared among members and only data characteristics need to be disclosed, zero-knowledge proof can be used. TEE and MPC can be used when data cannot be shared among members and data characteristics need to be exposed.
 
@@ -156,7 +157,7 @@ How to use Sogou input method and protect privacy? The experience improvement of
 
 The interesting thing about this problem, however, is that a slight concession to confidentiality can make the solution much cheaper in a clever way. The algorithm model is trained, but the process of updating the model does not necessarily require the original data. In other words, it's possible to make a series of transformations of users' data so that it no longer contains privacy, but it's still able to update the model. This algorithm is called federated learning, which is a privacy protection scheme for deep learning. Under this algorithm, model and update data can be fully exposed. Among them, the transformation step of updating data can adopt a mathematical method or TEE, MPC.
 
-"Light mode" is amazing, with the most direct way to solve the most urgent problems, in order to attract users. I think incremental development is a universal law, not just for privacy protection, but for the entire Internet industry. Blockchain practitioners must be aware of the reality that we are still in the early stages of blockchain and Web3.0, or maybe we even didn't get there. Users who are used to the Web2.0 experience will not adapt to Web3.0 overnight. It's the same with privacy protection. We have the most advanced technology, but in order to make the most of it, we have to go back to the product. Maskbook is a good entry point to guide Web2.0 users into the Web3.0 ecosystem from the user side. Personally, I suggest starting from the company side and gradually opening up the market of privacy protection. Once users are generally on board, more radical and thorough solutions can begin to show their capabilities.
+"Light mode" is amazing, with the most direct way to solve the most urgent problems, in order to attract users. I think incremental development is a universal law, not just for privacy protection, but for the entire Internet industry. Blockchain practitioners must be aware of the reality that we are still in the early stages of blockchain and Web3.0, or maybe we even didn't get there. Users who are used to the Web2.0 experience will not adapt to Web3.0 overnight. It's the same with privacy protection. We have the most advanced technology, but in order to make the most of it, we have to go back to the product. Maskbook is a good entry point to guide Web2.0 users into the Web3.0 ecosystem from the user side. Personally, I suggest starting from the company side and gradually opening up the market for privacy protection. Once users are generally on board, more radical and thorough solutions can begin to show their capabilities.
 
 ## How does private computing help users have their own data?
 
@@ -176,7 +177,7 @@ Numerous blockchain projects boast that they can "break the data island", which 
 
 - First, W3A provides Web and mobile SDK: a website owner can access the W3A SDK and track buried point content through end-to-end encryption. Here's the guarantee: the private key is only owned by the user and the TEE miner device, and neither the developer nor we can decrypt the data
 - Second, decentralize user data management: Users can enter the W3A console to manage data and its access rights with his private key signature. He can delete and download all his data
-- Third, to the third party who wants to use the data: he can submit for Phala network confidential smart contracts through the templated W3A contract or a custom SQL. These computing contracts will check whether the user authorizes with the private key signature. If completed, the analysis program can finish data analysis in the TEE, and showed the result data to the developer. In this process, no one can see the data, but  the whole process and data are trusted
+- Third, to the third party who wants to use the data: he can submit for Phala network confidential smart contracts through the templated W3A contract or a custom SQL. These computing contracts will check whether the user authorizes the private key signature. If completed, the analysis program can finish data analysis in the TEE, and showed the result data to the developer. In this process, no one can see the data, but the whole process and data are trusted
 
 So one might ask, does integrating W3A require complex development?
 
@@ -186,14 +187,14 @@ The answer is no, just embed a few lines of code into an existing application, a
 
 - The first is the end-to-end encryption, which is very mature and I won't mention too much.
 - The second is the encrypted data, which we will implement in three ways:
-  - By default, we use decentralized storage agreements, such as Filecoin, Sia and so on. Or even we choose a few strategic partnership agreements, such as Crust, a decentralized storage scheme that optimize the proof of space and time using TEE.
+  - By default, we use decentralized storage agreements, such as Filecoin, Sia and so on. Or even we choose a few strategic partnership agreements, such as Crust, a decentralized storage scheme that optimizes the proof of space and time using TEE.
   - And we also support users to choose where to store the data by themselves. Some people just want centralized storage. In this case, we will identify it so that those who use the data will also notice its specialty.
 
 ## Assume that I am a smart contract developer on ETH and want to integrate your privacy computing capacity, what do I need to do? Do I modify the codes directly or re-deploy it on another platform?
 
 We have two ways to implement it.
 
-If you don't want to completely migrate from Ethereum, you can call Phala through the bridge contract on ETH. Developers only need to deploy a confidential contract on the Phala chain to implement their core business. Through the cross-chain data, we can allow two-way calls from ETH to Phala, which can not only realize the confidentiality of Phala, but also reuse the rich ecology on ETH.
+If you don't want to completely migrate from Ethereum, you can invocate Phala through the bridge contract on ETH. Developers only need to deploy a confidential contract on the Phala chain to implement their core business. Through the cross-chain data, we can allow two-way invocations from ETH to Phala, which can not only realize the confidentiality of Phala, but also reuse the rich ecology on ETH.
 
 Complete migration can perform better. Phala supports WASM smart contracts and any language that supports WASM can be used to develop Phala contracts. In particular, for the existing Solidity code, the compiler can be used to automatically migrate the code from Solidity to WASM.
 
@@ -208,3 +209,22 @@ Now there are various techniques that can implement different degrees of privacy
 At present, confidential smart contract technology can be realized through multi-party computing (MPC) and trusted execution environment (TEE). The former is based on pure cryptographic techniques such as homomorphic encryption and zero-knowledge proof, does not rely on hardware, and can be efficiently applied in some specific fields, such as verifying random numbers, generating distributed keys, etc., but there is an average of one million times of the performance loss in general computing. The latter is based on trusted computing hardware (mainly Intel CPU), but it can already implement general-purpose computing efficiently.
 
 Phala Network chose a trusted computing solution and is committed to implementing a universal Turing-complete smart contract that protects confidential data.
+
+# Contracts
+
+## Why is cross-contract communication difficult?
+- All Eth miners are executing the contracts at the same time, and the consensus algorithm and safety are defined by Ethereum, so there is no problem communicating between the contracts. The problem is that the progress is too time-consuming.
+- Because TEE's blockchain consensus is guaranteed by TEE, each miner runs confidential contracts separately otherwise the entire work will get into trouble if some software is hacked. Another advantage is that this supports the system for parallel computing, and improves the performance.
+
+## Based on this question, how to implement trusted and verifiable function?
+Ekiden's solution is to compute each confidential contract locally and output the results on-chain. The downside is that this method will cause the inability of the invocation between confidential contracts.
+
+TEEX is not a computing network for running smart contracts. In smart contracts, all outputs are determined if given inputs. Therefore, the inputs are generally on-chain data. TEEX is more about separate computing tasks, where users directly provide data without a consistency guarantee. So TEEX is not available when it comes to computing the state synchronization between tasks.
+
+We detected this requirement and problem, and our design went one step further: contracts could invocate each other before performing computations, and Contract B could refer to the on-chain results of Contract A. This implementation method is very similar to the design of Polkadot's relay chain and parachain. The difficulties lie in data synchronization, state sequence and communication protocol. After studying with the Polkadot team, we have designed a mature scheme. It is easy to achieve the same effect with TEEX on Phala, but the reverse is not possible. 
+
+## How to ensure the authentication security of confidential contracts?
+If the buyer can submit an analysis code arbitrarily and the seller approves and executes it, most sellers will not be able to audit. And it is easy to embed bugs in complex code that are hard for auditors to detect.
+
+- We can maintain a codebase that holds the common audited modules, and if we build blocks from existing modules, there will be much less work.
+- Support for a generic analysis tool that covers a wide range of requirements with low audit costs (Centralized SQL class data Market product: Google BigQuery), such as SQL. 
