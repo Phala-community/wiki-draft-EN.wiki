@@ -228,3 +228,30 @@ If the buyer can submit an analysis code arbitrarily and the seller approves and
 
 - We can maintain a codebase that holds the common audited modules, and if we build blocks from existing modules, there will be much less work.
 - Support for a generic analysis tool that covers a wide range of requirements with low audit costs (Centralized SQL class data Market product: Google BigQuery), such as SQL. 
+
+# TEE
+## What is TEE？
+In a single word, the TEE Execution Environment is "isolated". We ensure the confidentiality and non-interference of the execution process by establishing a completely enclosed environment at the hardware level.
+
+Sounds incredible? Everyone probably has this kind of trusted hardware in their phones, such as the iPhone's fingerprint feature. The iPhone has a chip dedicated to fingerprint verification and storage. There is absolutely no way from the outside to interfere with the entire validation process or read any validation data. The chip only tells the app developer a "yes" or "no". Developers can trust fingerprint verification results as long as they can prove that the verification environment is complete.
+
+## Is it difficult to migrate the code?
+The code that runs inside the TEE needs to be developed under our SDK. But the buyer company, generally, already has a technical solution. Machine learning, for example, if performed within TEE, would require migrating a whole set of code to the SDK at a high cost.
+
+## Deep learning generally uses GPUs for massive computing. Is TEE based on CPU?
+- Currently, TEE only supports CPU. Nvidia is adding TEE support for its GPUs, so GPU computing will be possible in the future (but not now)
+- Consider parallel computing with numerous CPUs. In Google's experience, less complex computing tasks can be solved with the stack machine
+
+## What if TEE could be based on GPU? How to face the problem of TEE centralization when computing power is higher?
+To begin with, the higher TEE's computing power, the better it is for Phala, without causing the centralization problem, which is a characteristic of the TEE-blockchain combination architecture. The underlying reason is a fundamental difference between Phala and today's blockchain principles.
+
+Bitcoin and Ethereum use blockchain to solve the double-spending problem, and the price is that they need to run an expensive consensus algorithm on each node to achieve the consistent state of all nodes, thus implementing "de-trust".
+
+Unlike these chains, Phala's de-trust not only allows the hardware to act as a third party through trusted hardware guarantees but also enables data confidentiality. Thus, Phala's nodes are technically "non-Byzantine" in nature, and the contract can be safely executed without the need for an expensive consensus algorithm.
+
+Since Phala miners are non-Byzantine, some very practical features are available.
+
+The first is the parallelism at the contract level. Since non-Byzantine, we do not need to de-trust by consensus on each node, so each contract only needs to run on at least one miner, and each miner is only responsible for running his own contract, with different contracts executed in parallel throughout the network. As a result, the computational performance of the network increases linearly with the increase of miners, which can accomplish very high performance.
+
+The second is the inherent support of cross-chain. Phala's contract is executed in parallel, so we used the blockchain to complement TEE and designed a set of inter-contract interoperability protocol, which is compatible with Polkadot's XCMP, so cross-chain invocation is as simple as contract invocation.
+
