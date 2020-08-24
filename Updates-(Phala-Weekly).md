@@ -1,3 +1,98 @@
+## v0.2.8 08-23-2020
+### Highlight
+
+- Phala Stakedrop ended successfully! According to the recap, from May 15 to Aug 15, a total of 1.913 million KSM participates in Stakedrop, about 200 million RMB worth of funds. It is expected that 532 addresses will claim 27 million PHA awards, and more than 30% will claim more than 10,000 PHA ~ [🖇 Click to check the data recap](https://twitter.com/PhalaNetwork/status/1295954570162532352?s=19)
+- The Awakening of Nodes, the main program of PoC-2, comes to an end! The number of Testnet Rorschach nodes ranked 1st among Polkadot ecosystem over 20 days, exceeded 1,000 within 16 days,  and finally stabilized around 1,400 🚀. 
+- Stakedrop reward page is launched, KSM lockup participants can claim reward through [Step 1](https://stakedrop.phala.network/#/explorer) and [Step 2](https://stakedrop-claim.phala.network/).
+
+
+![](https://miro.medium.com/max/875/1*JOIzu2LBw0RwFzm_QeCb-A.png)
+
+
+
+
+
+
+
+
+
+
+### Development 
+
+1. Upgraded Phala Wallet App 
+
+- Bilingual in Chinese and English
+- Support mobile client
+
+2. Launched Stakedrop Claim App
+
+3. Completed PoC-3 mining pool protocol and Token distribution
+
+4. Developing
+
+- Integration of Phala Runtime Cumulus (Rococo) 
+- Online heartbeat signal of PoC-3 TEE
+- Light validation node of Libra in the confidential smart contract
+- Deployment of parachain
+
+### Community
+
+**Global Community:** Chinese 6,303 (+354) | [English](https://t.me/phalanetwork) 2,606 (+195) | [Russian](https://t.me/PhalaRussian) 185 (+15) | [Italian](https://t.me/phalaitalia) 74 (+14) | [Traditional Chinese](https://t.me/phalafaucetCN) 67 (+17) | [Bengal](https://t.me/phalabangladesh) 1,045 (-83)
+
+**Global Followers:** Wechat official account 7,481 (+703) | [Twitter](https://twitter.com/PhalaNetwork) 5,455 (+97)
+
+- Stakedrop award is available! Just two simple steps to claiming your PHA reward. Please follow the tutorial:
+
+> Mobile version in Chinese: https://www.yuque.com/docs/share/bae4b292-e1db-4636-8738-9b9f26481c67?#
+>
+> Web version in English: https://github.com/Phala-Network/phala-docs/wiki/KSM-Stakedrop
+
+- Secret Oracle Game is still underway! So far, there have been 21 winners, and the average deviation value of prediction does not exceed 2%;
+- Two data recaps are summarized and pubished;
+- A new device is passed through the motherboard mining test.
+
+## v0.2.7 08-16-2020
+### Highlights
+
+1. Phala's privacy product: [Dark Wallet](https://app.phala.network/wallet) is launched!🎉 At present, the secret assets have been operated on-chain for more than 500 times.
+
+![img](https://i.loli.net/2020/08/16/SQ7DoRGlkd6VrnC.png)
+
+2. Secret Oracle Game, adopted the technology of TEE and blockchain, is finally launched! To get PHA reward, follow the [tutorial](https://github.com/Phala-Network/phala-docs/wiki/Secret-Oracle-Game) and use Phala private transfer function to guess the price of BTC/ETH/KSM of the next day. 
+3. Phala's first airdrop, KSM x PHA [Stakedrop](https://github.com/Phala-Network/phala-docs/wiki/KSM-Stakedrop) comes to an end on Aug 15. Participants can check the final results on https://stakedrop.phala.network/ (on Web or Maths Wallet) and bind the ETH address to get PHA airdrop.
+
+### Development
+
+1. Launched the function of  converting the assets, and upgraded 
+2. Added transaction history query function for pRuntime.
+3. Completed the first testing of Cumulus parachain on the local network.
+4. Completed the Add of Phala Network SS58 address type
+5. Displayed the results of Stakedrop.
+6. Developing:
+   - Integration of Phala Runtime Cumulus (Rococo)
+   - Online heartbeat signal of PoC-3 TEE
+   - TEE Authorization of PoC-3 and token distribution
+   - Light validation node of Libra in the confidential smart contract
+   - Deployment of parachain
+
+
+
+### Community
+
+- **Global Community:** Chinese 5,949 (+88) | [English](https://t.me/phalanetwork) 2,411 (+657) | [Russian](https://t.me/PhalaRussian) 170 (+20) | [Italian](https://t.me/phalaitalia) 60 (+10) | [Traditional Chinese](https://t.me/phalafaucetCN) 50 (+3) | [Bengal](https://t.me/phalabangladesh) 1,128 (-210)
+- **Global Followers:** Wechat official account 6,778 (+151) | [Twitter](https://twitter.com/PhalaNetwork) 5,358 (+1097)
+- Welcome our new watchmen from China, Spain and Vietnam.🍻
+- Dropped an end to [Stakedrop](https://github.com/Phala-Network/phala-docs/wiki/KSM-Stakedrop) and [Testnet Rorschach](https://medium.com/phala-network/meet-phala-testnet-rorschach-and-100-000-pha-incentive-program-eb297650f756). Please stay tuned for our updates about the data review.📣
+- Determined the task logic and reward claim process of  [The Watchman Program](https://medium.com/phala-network/phala-watchman-program-building-a-web3-0-trustless-world-with-phala-36900be308c4). Phala will reduce the entry threshold and raise the threshold for receiving rewards, so as to encourage broader community participation and fairer distribution of rewards.
+- Further optimized the guide for newcomers and the community task presentation, referring to the research of the Web2 user community system. The content output structure will be upgraded after that.
+- Released a new version of Phala Mall, which will feature more cool derivative products.
+
+### Preview
+
+- The launch of Stakedrop reward claimling page.
+- A celebration for the long stability number at 1500+ for Phala nodes.
+- Mining Program for PoC-3 Testnet.
+
 ## v0.2.6 08-09-2020
 ### Highlights
 
