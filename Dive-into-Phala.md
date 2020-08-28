@@ -255,3 +255,16 @@ The first is the parallelism at the contract level. Since non-Byzantine, we do n
 
 The second is the inherent support of cross-chain. Phala's contract is executed in parallel, so we used the blockchain to complement TEE and designed a set of inter-contract interoperability protocol, which is compatible with Polkadot's XCMP, so cross-chain invocation is as simple as contract invocation.
 
+## It seems that your current technology solution is more dependent on Intel. Most people think that Intel may less likely to do evil, but technically it would be better to be able to switch freely. So what are your plans in this respect? Are you considering more platforms? Such as AMD?
+
+First, let's review a bit of background: TEE is a set of TEE system standards issued by Global Platform in 2010, not made by Intel alone. We have written an origin story before, you may have a look if interested.
+
+Many commercial or open-source products generally refer to TEE standards and implement it in accordance with its defined functional interfaces. TEE standard features are approximately defined as follows:
+
+- Security mechanism of software and hardware cooperation: Isolation is its essential attribute., which can be completed by software, hardware or more security mechanisms integrating software, hardware, IP and bus
+- Computing power sharing: equivalent computing power and hardware resources that support CPU
+- Openness: TEE is necessary only if there is a corresponding REE side. Only in openness can the protection of trusted execution environment be required
+
+In addition to SGX in Intel, there are other solutions like SEV in AMD, TrustZone in ARM. But we choose Intel hardware as the first batch of TEE because the Intel platform is both open and mature. To prevent the miners (and even Intel) from doing evil, the characteristics of blockchain networks come into play: the Network is needed to verify whether the delivered CPU results are trusted. Phala Network creates an abstraction layer on the signature, not relying entirely on Intel to tell whether the signature or the result is trusted. There is a remote authentication protocol in Intel, which we just integrate it. Assuming Intel does evil, or there's a bug in the hardware, or some more mature TEE protocol comes out (like the GPU protocol for AI learning), Phala network will all integrate them well.
+
+This can also be considered as a complementary to TEE from blockchain!
