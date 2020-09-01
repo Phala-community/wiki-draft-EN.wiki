@@ -299,7 +299,7 @@ The interesting thing about this problem, however, is that a slight concession t
 
 "Light mode" is amazing, with the most direct way to solve the most urgent problems, in order to attract users. I think incremental development is a universal law, not just for privacy protection, but for the entire Internet industry. Blockchain practitioners must be aware of the reality that we are still in the early stages of blockchain and Web3.0, or maybe we even didn't get there. Users who are used to the Web2.0 experience will not adapt to Web3.0 overnight. It's the same with privacy protection. We have the most advanced technology, but in order to make the most of it, we have to go back to the product. Maskbook is a good entry point to guide Web2.0 users into the Web3.0 ecosystem from the user side. Personally, I suggest starting from the company side and gradually opening up the market for privacy protection. Once users are generally on board, more radical and thorough solutions can begin to show their capabilities.
 
-## Why you choose blockchain for the privacy solution?
+## Why do you choose blockchain for the privacy solution?
 
 The main function of zero-knowledge proof is privacy transactions, and Phala Network combines the advantages of TEE and blockchain to realize a universal smart contract that can keep data confidential, and breaks the restriction that all data in smart contracts must be disclosed.
 
@@ -355,7 +355,7 @@ I think there are four directions of "freedom" that need to be solved:
 
 - Financial privacy rights
 - Data privacy rights
-- Expression pivacy rights
+- Expression privacy rights
 - The right not to be monitored in the physical world
 
 Orchid can solve the fourth, Dimension goals are 3 and 4, Phala goals are 1, 2. We focus on data privacy rights.
@@ -376,11 +376,116 @@ If there is no such technology in the world, then this is an ethical problem; if
 
 In fact, the laws of various countries have begun to improve the protection of citizens’ privacy rights on a large scale, and the guarantee of detrusting can only use blockchain technology. So I don’t think it’s trouble, but an opportunity
 
-## please use One sentence for the future world with privacy.
+## Please use One sentence for the future world with privacy.
 
 I need to quote Lincoln here
 
 > that this world, under the crisis of centralized trust, shall have a new birth of freedom and that data use of the people, by the people, for the people, shall not perish from the earth.
+
+
+
+## Since the topic is "trusted data interaction," what would a trusted data interaction look like? What's the difference between interacting with traditional data?
+
+Let me start with my understanding of traditional, or Web2, data exchange.
+
+In the era of big data, we have seen the explosive growth of data,  but the preservation of data is purely dependent on the credit of large  companies. The reason behind this is that the data is so easily copied  that users themselves cannot keep it safe.
+
+There is a famous idea called Murphy's Law, which means that if there are two or more ways to do something, someone will definitely choose  the one that will cause a disaster. So it actually means: if something  has the possibility of going bad, no matter how small the possibility  is, it will always happen.
+
+Therefore, we may notice the following phenomenon:
+
+- As you register more and more accounts, we find that our ID Numbers, Phone Numbers, QQ Numbers are frequently in the harassment calls,  telecom fraud.
+- As artificial intelligence grows, we find that our facial images are used in many company databases for machine learning, but the data can  also be used to unlock and authenticate by hackers.
+- Not one of these crimes, but one that all Internet companies are  doing: using your data to figure out your portrait and behavior so they  know how to make more money!
+
+This is a case from the perspective of personal privacy, and there is also a lot of business in which the confidential information of  companies and enterprises is not protected due to the flow of business data. The reason is that corporate data are now "rule by man" rather than "rule by law".
+
+What is "rule by man"?
+
+Your data will be reported and stored in the database of APP Company. Several groups and people will maintain this data table. When the business needs, the programmer in charge of data will be asked for permission, and he will send a data result to others.
+
+In a large company, this process must have strict security and authority management measures. But what's the problem? The problem is, as long as it's managed by people, you can prevent it for a while, but not for years or forever. Because programmers can do evil, companies can do evil or even fail, so do the people who purchase data, and you have no control over how your data is used.
+
+So what should a trusted data interaction look like?
+
+
+![](https://hackmd.io/_uploads/SkBXyerA8.png)
+
+### Implement data trusted interaction
+
+It is hoped that different institutions can provide a set of unified standards for information index, query, exchange and data tracking built in the collaborative computing network, so as to implement the trusted connectivity of data among institutions, solve the problems of data security and privacy, and greatly reduce the friction and transaction cost of data information transaction
+
+### Implement data security query
+
+The data security query is an important application field of secure multi-party computing. The use of secure multi-party computing technology can ensure that the data querying party can only get the query results, leaving the other record information of the database unknown. At the same time, the party that owns the database does not know the user's specific query request.
+
+### Implement joint data analysis
+
+With multiple data technology development, production and the collection of data and information in social activities have increased dramatically. Sensitive information data collection, interagency cooperation as well as the operation of multinational companies challenges traditional data analysis algorithm. Existing data analysis algorithms could lead to privacy leakage. Under this situation, privacy, and security problems in data analysis gain a lot of attention.
+
+## In the era of big data, product iteration and enterprise development are inseparable from data. In the face of the economic downturn and uncertainty under COVID-19, companies must grasp the value of critical operational data to succeed. So how do you make it easier and more reliable for companies to access their operational data?
+
+First of all, I'm glad we've reached a consensus on the importance of data: data is the key to the continued success of a business.
+
+But there is an implicit condition: that this data is the "exclusive method" of the successful business, or Gollum's "my precious" in the Lord of the Rings.
+
+It is such a valuable thing that only establishing "ownership" can help companies compete. So we can get a few key elements:
+
+- The collection of trusted data by the enterprise should be equal to or even lower than the original collection cost
+- The data collected should be encrypted to establish ownership. Fully public data does not provide a competitive advantage
+- Data should be used in a "trusted" environment
+
+As we all know, the reason the Internet has been able to flourish and create so many smart services is that everyone's every move is reported to Internet companies through buried points. Companies can merge,  acquire, and resell their data, so giants like BAT and FLAG can make the most efficient insights and business decisions.
+
+So how do you make changes? We want to start reporting from the buried point and step by step from the root cause to make the world a little better. We hope to provide an analysis tool with low access cost and similar experience as Google Analytics, which can help developers and enterprises analyze product data under the premise of protecting user privacy, and even anyone under the premise of confidentiality. You can use the long tail data for analysis after user authorization. This product is Web3 Analytics (here in after referred to as W3A)
+
+We designed this product from the perspective of data rights, and finally formed a separation of three powers:
+
+- Data ownership: Physically guarantee that data ownership only belongs to the user, the key here is a privacy protection
+- Data computing power: computing power is enforced by the  authorization system through the blockchain guarantee, so it belongs to  the confidential smart contract (the purpose of the Phala network is to  run the confidential smart contract)
+- Data usage rights: circulated by the authority system, users authorize developers and third parties can use the authorized parts
+
+## In the face of the epidemic, we always want to do something. Can you talk about the role of blockchain technology in epidemic prevention and control? At the same time, we know that tracing the outbreak has brought a lot of private data disclosure, and there is a delicate balance between security and privacy. How will privacy technologies play a role in epidemic prevention and control?
+
+Interesting question. In my opinion, in the epidemic situation, blockchain plays the role of "enhanced tracking". However, this technology is a double-edged sword. If it does not cooperate with the role of "protecting privacy", it will turn into a terrible result!
+
+What we can see from this epidemic is that blockchain has been widely used in material tracking and charity management. @Suji himself is also the leader of the donation project to North America initiated by Gitcoin, so this is a very helpful new breakthrough for the epidemic management.
+
+There is no doubt that blockchain can help governments track and trace where everyone has been. The biggest benefit of blockchain, of course, is that no one can lie. But (luckily) so far no government has used blockchain to track the behavior of humans themselves!
+
+Phala previously translated an article titled "The World After Coronavirus" by Yuval Noah Harari. His concern is that the epidemic will accelerate the government's intensification of surveillance technologies, which is likely to continue in the post-epidemic era. Such a deployment process is actually quite justified. This is exactly what we need to be vigilant and worried about.
+
+In fact, there have been some leaks of surveillance records in China.
+
+Of course, I'm not saying because of privacy concerns, we shouldn't collect everyone's data to help prevent the epidemic. According to some measures taken by Apple and Google, we believe that it is possible to track the epidemic records reasonably without revealing people's secrets.
+
+For example, Through Phala's Web3 Analytics, users can personally manage their own travel data. The user's data is encrypted, and the decryption ability is only available with a user signature. The decryption process is performed in Phala's TEE miner machine, and no module can spy on the execution of TEE.
+
+The epidemic prevention station only needs to request user authorization, and the requested content may be:
+
+- Have you visited XX Supermarket in Chaoyang District, Beijing recently?
+
+When authorized, Phala replied: No.
+
+It would be much better to use this process to manage epidemic data.
+
+
+
+## There are endless cases of data leakage, from Facebook before, to ZOOM,  Xiaoguo Culture, and China Citic Bank recently. From the perspective of the reasons for the leakage, it can be seen that there are technical reasons and human reasons. Then, how can privacy computing solve these problems in the future? What will the future business model of private computing look like?
+
+There used to be a saying called, there's a society where there are people. My understanding of privacy leaks is that where there are people, there are insiders.
+
+Many of my friends know from my previous experience that data breaches are actually an old industry that can never be completely eliminated. As long as there is a demand, someone will find a way to get hold of it. The main ways of data leakage at present are:
+
+- The hackers always maximize the value of the personal data
+- The demand side subscribes and then intermediaries go to find an insider from the data owner, and this pattern is increasing
+
+And you might say, gee, my data isn't worth it, and you can do nothing with it. Not really: when the data list is exposed, it appears to have low value in the product, not zero value. For example, even if I only know the relationship between your mobile phone number and your pet APP account, I can analyze a lot of expansion values. So terrible, and how do we solve it?
+
+- A path that reduces human participation, transforming from a human node to a de-trusting node
+- Raise the cost of doing evil as much as possible
+
+In fact, all of the issues presented here are based on similar ideas, which are generalized multi-party security computing to solve the problem of data exchange and the de-trust of data computing. I won't go into more details. Personally, I believe this is the future!
 
 ## How does private computing help users have their own data?
 
