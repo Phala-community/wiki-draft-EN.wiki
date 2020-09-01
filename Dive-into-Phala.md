@@ -228,6 +228,76 @@ What does this have to do with blockchain?
 
 As you can probably see, the smart contracts in the blockchain are open, transparent, and verifiable. In many situations of trust crisis, smart contracts play a very good role. But what if I want to execute a smart contract that no one can see? Let's say we have some confidential corporate data that we want to implement on the blockchain. How do we do that? There is no mature method yet. So we want to implement smart contracts that protect privacy through trusted intermediaries!
 
+## Why did the project choose Substrate technology? How is it going so far?
+
+As a blockchain framework, Substrate has realized most of the common functions encountered in the blockchain development field, such as point-to-point network connection, configurable consensus algorithm, common encryption algorithm, database storage, transaction management, etc. By using Substrate, we are able to focus more on Phala's specific capabilities, which are liberated from underlying complex technologies.
+
+Phala's goal is to become a parachain in Polkadot ecosystem. Not only do we implement confidential smart contracts on our own chain, but we want to offer this function to other chains, and Polkadot is the perfect program to do that.
+
+Phala Network developed based on Substrate, can easily be integrated on Kusama, a cross-chain protocol on Polkadot, which has many advantages, such as cross-chain interaction and shared security -- without it, the value of cross-chain would be greatly compromised. With SPREE, Polkadot solves the security problem of cross-chain, which was the main reason we chose Polkadot. As a protocol that needs to provide privacy contract capability to other smart contract platforms, Phala Network needs to interoperate with other chains through Polkadot's cross-chain protocol. And that's the reason.
+
+## What difficulties did Phala encounter in developing the technology?
+
+The main difficulty is that it is hard to predict what we will meet.
+
+One difficulty we have encountered recently is that, in order to enable TEE and the blockchain to verify each other, a Substrate light validation node needs to be implemented in TEE, and we are the first team to do so outside the Substrate. But thanks to support by Parity, we quickly implemented a prototype with their help that is already available on the current testnet.
+
+## If it is not practical to use on-chain blockchain technology to improve Internet applications, how to understand the centralization of some privacy technology solutions?
+
+This question can be more straightforward, in fact, it is a critical problem of the centralization of TEE, which we may question as usual, like "What hardware do you run your nodes on?" But as for today, I will just answer this question and make us less confused.
+
+First, let's review a bit of background: TEE is a set of TEE system standards issued by Global Platform in 2010, not made by Intel alone. We have written an origin story before, you may have a look if interested.
+
+Many commercial or open-source products generally refer to TEE standards and implement it in accordance with its defined functional  interfaces. TEE standard features are approximately defined as follows:
+
+- Security mechanism of software and hardware cooperation: Isolation  is its essential attribute., which can be completed by software,  hardware or more security mechanisms integrating software, hardware, IP  and bus
+- Computing power sharing: equivalent computing power and hardware resources that support CPU
+- Openness: TEE is necessary only if there is a corresponding REE  side. Only in openness can the protection of trusted execution  environment be required
+
+In addition to SGX in Intel, there are other solutions like SEV in  AMD, TrustZone in ARM. But we choose Intel hardware as the first batch  of TEE because the Intel platform is both open and mature. 
+
+To prevent  the miners (and even Intel) from doing evil, the characteristics of  blockchain networks come into play: the Network is needed to verify  whether the delivered CPU results are trusted. Phala Network creates an  abstraction layer on the signature, not relying entirely on Intel to tell whether the signature or the result is trusted. 
+
+There is a remote authentication protocol in Intel, which we just integrate it. Assuming Intel does evil, or there's a bug in the hardware, or some more mature TEE protocol comes out (like the GPU protocol for AI learning), Phala  network will all integrate them well.
+
+Imagine if we could build a consortium on the blockchain to provide TEE with a certification infrastructure for a variety of vendors. We could further reduce the reliance on vendor trust. This is also a complementary from blockchain to TEE!
+
+As friends from Arpa shared, using homomorphic encryption and confounding circuits to implement the MPC protocol of pure mathematics and cryptography is very powerful. However, there are both advantages and disadvantages for it and TEE. The advantage of the TEE is the capacity of general computing and the support for computations at a large amount. This is very suitable for the enterprise with enormous computing, and rapid change in demand, or for users on customer client.
+
+Therefore, we have also implemented a Use case, namely Web3 Analytics, a decentralized data analysis platform for long-tail users and developers. You can embed the data collection SDK under a privacy and security environment into your website in one minute, and you can also enjoy the same statistical services as YouMeng and Google. This product is difficult to implement, adopting the technology of homomorphic encryption. 
+
+To try the demo: http://w3a.phala.network/
+
+
+
+## What parts of information security can blockchain influence? What are the basic solutions and what are the ones that tend to be customized by business needs (e.g. DID, password management, transaction privacy, confidential smart contracts, etc.)?
+
+Thanks a lot. If Arpa and Platon are startups, then Phala will be a start-start-start-startup. I will simply share my opinions here~
+
+Let's put privacy computing aside, blockchain alone has contributed a lot to traditional information security. For example, the blockchain consensus system basically solves the Byzantine general problem in the traditional information security problem, which is all understood here. Let me focus on the MPC problem.
+
+In 1982, Academician Qizhi Yao put forward an idea called  "millionaire". Two millionaires meet on the street. Each wants to know  who is richer without revealing the exact amount of their wealth. How do you know who has more money without a third party?
+
+In the field of cryptography, the problem can be described as "a  collaborative computing problem between a group of distrustful  participants that protects privacy without a trusted third party." He  also released a theoretical framework called "Secure Multi-party  Computation" (MPC).
+
+At present, there are two mainstream methods to solve this kind of  problem: one is to use pure cryptography, which sounds the most ideal  one, but in fact, the current computing power is not up to the cost of  this method; The other approach is to use a hardware design that  implements a Trusted Third party (TTP), which can receive private data  input from multiple parties, execute the established logic honestly, and report back the results. This hardware solution is already owned by  thousands of devices, and this is the CPU TEE (Trusted Execution  Environment).
+
+The MPC, in a broad sense, will have a great breakthrough in the application of Internet infrastructure:
+
+### Implement data trusted interaction
+
+It is hoped that different institutions can provide a set of unified  standards for information index, query, exchange and data tracking built in the collaborative computing network, so as to implement the trusted  connectivity of data among institutions, solve the problems of data  security and privacy, and greatly reduce the friction and transaction  cost of data information transaction
+
+### Implement data security query
+
+The data security query is an important application field of secure  multi-party computing. The use of secure multi-party computing  technology can ensure that the data querying party can only get the  query results, leaving the other record information of the database  unknown. At the same time, the party that owns the database does not  know the user's specific query request.
+
+### Implement joint data analysis
+
+With multiple data technology development, production and the  collection of data and information in social activities have increased  dramatically. Sensitive information data collection, interagency  cooperation as well as the operation of multinational companies  challenges traditional data analysis algorithm. Existing data analysis  algorithms could lead to privacy leakage. Under this situation, privacy, and security problems in data analysis gain a lot of attention.
+
+Confidential smart contracts are infrastructure, not custom applications. In fact, it is more about finding the most suitable scene for landing in these three directions, such as finance, data banking, medical treatment, artificial intelligence and so on.
+
 # Privacy Protection
 ## Speaking of private computing, most users are insensitive. Could you introduce more from the perspective of future daily life? What is missing without privacy computing power?
 
