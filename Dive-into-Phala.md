@@ -153,6 +153,63 @@ Since Phala is one of the members of Polkadot, of course we will compliment and 
 
 As the chief scientist of Phala Network, I am mainly responsible for the design of the protocol and solving core technical problems, so I pay more attention to the performance and security issues of the protocol compared with specific development. Of course, I also have to do programming. And it's time for a commercial break. If you are interested in Web3.0/Rust/Trusted computing, please join us!
 
+# Polkadot
+
+# W3A
+
+## Would you please first introduce the product W3A?
+
+I'd like to start with two questions: are Web3.0 products necessarily decentralized? Does big data have to invade users' privacy?
+
+These are questions that haunt us as they express the disconnect between two generations of networks: we don't think there's necessarily a clear distinction between decentralized, private, and usable Internet products; We also don't think the product of blockchain world is enough web3.0. In fact, numerous blockchain DAPP and official website are using centralized Google Analytics products
+
+Therefore, we want to be able to provide access to a low-cost analysis tool like  Google Analytics, which is able to help developers and enterprises to protect the privacy of users as well as analyze data. Under the premise of confidentiality, anyone after authorized can use long-tail data for analysis.
+
+Web3 Analytics is a decentralized Google Analytics alternative aiming to give users full control of their data. It provides web performance measurement, customized statistics, and data visualization dashboard.  With the power of TEE, users’ personal data are kept secret and can only be used in an approved way. As a result, users literally get 100%  control of their data.
+
+## What problem does W3A solve? And what are the functions?
+
+We are going to build a decentralized off-chain data management and statistics tool to solve the following problems:
+
+- Web3 developers have no choice but to trust big internet companies  and use online statistics tools like Google Analytics. (More than 70% of the  websites are using Google Analytics)
+- However, in such centralized solutions, the big companies control  all the users data. Users have no way to download or delete their data,  neither decide how the data is used by others.
+- Finally, users and developers cannot profit from the additional value created by their data.
+
+Web3 Analytics is featured for:
+
+- Automatic and customized event measurement and statistics for Web and Mobile apps
+- Data visualization on the developer dashboard
+- Decentralized data management: Users have 100% control over the  collected data and its access permission on a personal data console
+- Data Plaza: A marketplace for data rental
+
+## Why is this product more accessible to developers and users than Google Analytics? In addition to privacy, can it be compared with Google in terms of quantity or experience?
+
+W3A does two main things: it lets users take back ownership of their data, and it breaks down the data isolations, allowing analysts to exploit the data under the users' control.
+
+For the user, W3A not only gives the user maximum privacy control but also potentially makes profits for the user, which is similar to Brave/BAT.
+
+For developers, the promise of privacy can reflect a sense of responsibility to users and produce additional revenue when the data generates value.
+
+So one might ask, does integrating W3A require complex development?
+
+The answer is no, just embed a few lines of code into an existing application, and our confidential contract will do the rest. It's as simple as integrating Google Analytics. We will provide a personal data management App for users and a data analysis backend for developers.
+
+## How is Phala's subsequent node designed and how do developers join? Are there incentives for early developers?
+
+In Phala network, the core roles are Gatekeeper, Trusted Miner, nominators, and Phala DAO. We adopt the NPoS mechanism, which is similar to Polkadot, to implement node election and community governance. 
+
+The Gatekeeper is similar to the validator node, but it needs to be equipped with TEE to implement key management within TEE's network and ensure network security. 
+
+The confidentiality of Phala's confidential smart contract is achieved by TEE, which requires miners running CPUs equipped with TEE to compute and execute confidential contracts. TEE miners will: access and profit from mining client which provides computing power for the network
+
+Phala's governance is jointly participated by developers, Gatekeepers, investors, miners, and common users; as a DAO, they will be responsible for decisions of community governance, development, finance, and growth of the entire Phala Network.
+
+With our first product, W3A, users and developers can both be motivated. Developers will participate in the chain change mining, we will be the first access to W3A developers to provide generous incentives. Users provide data to the W3A network, and can participate in data mining, that is, when they visit a W3A website, they can be rewarded according to the amount they use. In addition, we have a corresponding incentive plan to reward participants who contribute to the promotion of W3A.
+
+## What is the current progress of the new product? When will it be officially launched? How to participate?
+
+Our pivot product is W3A. We will test it in March, and it will be available to ordinary developers and users in April. At that time, Phala Network will also launch the testnet. We welcome Web2.0 and Web3.0 developers to integrate W3A into their products, as well as users to experience our personal data management App and get rewards.
+
 
 
 # Technology
