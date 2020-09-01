@@ -184,7 +184,7 @@ Web3 Analytics is featured for:
 
 ## Why is this product more accessible to developers and users than Google Analytics? In addition to privacy, can it be compared with Google in terms of quantity or experience?
 
-W3A does two main things: it lets users take back ownership of their data, and it breaks down the data isolations, allowing analysts to exploit the data under the users' control.
+W3A mainly does two things: it lets users take back ownership of their data, and it breaks down the data isolations, allowing analysts to exploit the data under the users' control.
 
 For the user, W3A not only gives the user maximum privacy control but also potentially makes profits for the user, which is similar to Brave/BAT.
 
@@ -204,7 +204,6 @@ The confidentiality of Phala's confidential smart contract is achieved by TEE, w
 
 Phala's governance is jointly participated by developers, Gatekeepers, investors, miners, and common users; as a DAO, they will be responsible for decisions of community governance, development, finance, and growth of the entire Phala Network.
 
-With our first product, W3A, users and developers can both be motivated. Developers will participate in the chain change mining, we will be the first access to W3A developers to provide generous incentives. Users provide data to the W3A network, and can participate in data mining, that is, when they visit a W3A website, they can be rewarded according to the amount they use. In addition, we have a corresponding incentive plan to reward participants who contribute to the promotion of W3A.
 
 ## What is the current progress of the new product? When will it be officially launched? How to participate?
 
@@ -356,9 +355,10 @@ I think there are four directions of "freedom" that need to be solved:
 
 - Financial privacy rights
 - Data privacy rights
+- Expression pivacy rights
 - The right not to be monitored in the physical world
 
-Orchid can solve the fourth, Demention goals are 3 and 4, Phala goals are 1, 2. We focus on data privacy rights.
+Orchid can solve the fourth, Dimension goals are 3 and 4, Phala goals are 1, 2. We focus on data privacy rights.
 
 In the era of big data, we have seen explosive growth of data, but the preservation of data is purely dependent on the credit of large companies. The reason behind it is that the data is too easy to be copied, and users cannot keep it properly.
 
