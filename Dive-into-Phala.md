@@ -417,6 +417,38 @@ The second is to develop DAPP without a server directly on the blockchain. This 
 
 For example, a developer needs to develop a dapp, and needs to use Ethereum-like smart contracts, confidential smart contracts, and decentralized storage after encryption of private data. It can be developed on any blockchain and easily invoke the Phala protocol. To complete the off-chain black box mission.
 
+## I feel that there seems to be a new paradigm on the Internet, that is, the data is getting isolated. You may feel it directly from the less and less valuable information from Google research. Whether Facebook or Taobao or WeChat, everyone makes their data tightly closed up. What I want to ask is, is sharing the trend of data? Why is sharing getting harder? Has the way of sharing changed?
+
+That's right, the development of big data is actually the development of data isolation, a 10-year cycle phenomenon. Ten years ago we were excited about the application situation and the increased value of the Internet, but it took ten years for the problem to emerge: there is no such thing as a free lunch.
+
+To put blockchain aside, we just talk about technology trends, such as Serverless, edge computing, federated learning, etc., behind them is data sharing. In a more macroscopic and more generalized language, it is the spiral rise between new technology - local efficiency improvement - security & ethical legitimacy. In fact, the underlying logic of this wave of technology trend is more security and human rights thoughts, with lower local efficiency but a better global basis. Behind this wave, perhaps, is the rise of the new situation based on new digital infrastructure, but I won't go into the details of the science fiction.
+
+Forgive me for being metaphysical.
+
+But the data trends in this cycle are shared because the bottleneck of the old paradigm has already been reached and cannot support the next wave of technological revolution. So what we're doing is more about helping lay the groundwork for the next generation.
+
+## How do you think of the balance between privacy and efficiency? Some people say that if data is handled by users, it can not produce the greatest commercial value, what do you think? In addition, as to the privacy capability of privacy computing, how much is the cost of the performance?
+
+First of all, it is a kind of sophistry to say data cannot produce the greatest commercial value if in users' hands. To recognize that, it only needs to distinguish the ownership and the right of using the data.
+
+Data ownership should belong to the user himself, that is, the data generation party, and the use of data should be the user entrusted by the property party to generate value.
+
+This philosophy is more elaborated in Marx's thought, with more derivative points, such as relations of production, factors of production and so on. What needs to be clear is: technically, the right of property and use can accomplish separate, without influencing the usage and that's the deal! If someone holds that opinion, he is either stupid or bad. If this person is from an Internet company, then he is certainly a very bad guy.
+
+The cost of privacy computing, of course, exists. But you can think of it as a slider with privacy Max and performance sacrifice Min on the left, and privacy Min and performance sacrifice Max on the right. Phala's TEE scheme is equivalent to the middle position, while the main cryptography means such as zero-knowledge proof and FHE are in the left position, each of which has different applications.
+
+## In your opinion, what is the biggest obstacle to privacy protection?
+
+Privacy protection is a progressive development process. Starting at the legislative and compliance level, if we have more advanced technology  tools, they will lead to less frictionless, more efficient, and more  thorough solutions towards privacy protection. So I think this question can be discussed from both technical and non-technical perspectives.
+
+From the technical point of view, the early privacy protection technology focuses on zero-knowledge proof, mainly used to protect the privacy of transfer, and has great limitations in function and performance. New technologies based on the MPC and TEE are emerging to enable more complex and generic smart contracts, which we will cover in more detail later.
+
+However, technology alone is not enough, we need to find the most reasonable landing situation, so that users can benefit from it.
+
+In the era of big data, we have seen the explosive growth of data, but  the preservation of data is purely dependent on the credit of large  companies. The reason behind this is that the data is so easily copied  that users themselves cannot keep it safe. This problem is exactly what Phala's confidential smart contract is best at solving. So for now we think that the best direction would be in the situations that involve sensitive data exchange and computing,
+
+
+
 ## Cryptocurrency + Privacy = Troubles?
 
 Privacy protection is a gradual development process. Starting from the legislative and compliance level, if we have more advanced technical means, these technical means will lead to less friction, more efficient and more thorough privacy protection solution.
