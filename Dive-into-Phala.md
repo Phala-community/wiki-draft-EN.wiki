@@ -42,7 +42,7 @@ Phala is not Byzantine. We de-trust with trusted hardware guarantees, but hardwa
 
 So we are back to the same problem as bitcoin, and we need to solve both problems with blockchain. The state data is encrypted and stored on chain so that anyone can download it without permission. With the consensus algorithm, each node is in a consistent state.
 
-In addition to data confidentiality, we have two advantages. The first is contract-to-level parallelism, which achieves extremely high performance because, being non-Byzantine, we do not have to implement de-trust by consensus on each node. The second is the natural support for cross-chain. Phala's contracts are executed in parallel, and need to be implemented in conjunction with the interop protocol between smart contracts to invocate each other. This interop protocol can be used not only between contracts, but also in a variety of cross-chains (bridges in Phala, ICMP protocol for Polkadot, etc.).
+In addition to data confidentiality, we have two advantages. The first is contract-to-level parallelism, which achieves extremely high performance because, being non-Byzantine, we do not have to implement de-trust by consensus on each node. The second is the natural support for cross-chain. Phala's contracts are executed in parallel and need to be implemented in conjunction with the interop protocol between smart contracts to invocate each other. This interop protocol can be used not only between contracts but also in a variety of cross-chains (bridges in Phala, ICMP protocol for Polkadot, etc.).
 
 So to summarize, Phala contains a main chain and a trusted hardware miner network that will strive to become a parachain of Polkadot. The contract is executed in parallel on the trusted node, and the developer deploys the bridge and Dapp in the form of a contract over the network. Among them, the main chain provides cross-contract, cross-chain calls, miners provide computing power, and the bridge communicates with the external blockchain.
 
@@ -138,9 +138,9 @@ The confidentiality of Phala's confidential smart contract is achieved by TEE, w
 
 There will be nothing without applications.
 
-We concentrate on trusted computing, so the data (content) is necessary to get the business started. Most of the token iwill be used to reward developers who integrate on  W3A (as long as they have a website), as well as users on the former app or website, which is a bit like BAT's reward logic.
+We concentrate on trusted computing, so the data (content) is necessary to get the business started. Most of the token will be used to reward developers who integrate on  W3A (as long as they have a website), as well as users on the former app or website, which is a bit like BAT's reward logic.
 
-The paying users are mainly divided into two categories:
+Paying users are mainly divided into two categories:
 
 - Developers who need to develop and deploy confidential smart contracts. This group may find a promising product that can't be completed by a normal smart contract, so they can deploy the confidential contract through Phala to develop it
 - The other part is a third party that uses a confidential smart contract. Like DAPP users, businesses, data analytics companies, etc., they need to pay Phala to get private computing results or services.
@@ -154,6 +154,47 @@ Since Phala is one of the members of Polkadot, of course we will compliment and 
 As the chief scientist of Phala Network, I am mainly responsible for the design of the protocol and solving core technical problems, so I pay more attention to the performance and security issues of the protocol compared with specific development. Of course, I also have to do programming. And it's time for a commercial break. If you are interested in Web3.0/Rust/Trusted computing, please join us!
 
 # Polkadot
+
+## How to achieve win-win cooperation between projects?
+
+One of the great features of Polkadot ecology is that there is complementarity, rather than competition, between the projects.
+For example, if Phala Network wants to implement its business vision of replacing better data systems in the web2.0 world, it needs:
+
+- Phala's own privacy protocol and computing power
+- Ethereum, Libra, EOS, and other public chain developers. Ethereum Bridge, Libra Bridge (we made this), EOS Bridge (Bifrost Rainbow Bridge), and native smart contract chain, i.e. Darwin, Printed, Edgeware
+- Data storage. Filecoin Bridge, or other third-party data protocol (Crust)
+- In order to use the third party protocol, you also need to pay money, which requires stable tokens and Defi facilities (Acala).
+
+So you can see that any business needs the help of other businesses, which is why Polkadot can be implemented, while other chains can not. Phala always goes to great lengths to collaborate with other projects, because you can't do it on your own if you want to succeed.
+
+## Prediction: Who will get the first slots?
+
+A few characteristics of becoming a slots owner that I predict:
+
+- Get a Grant
+- In the Substrate Builders Program
+- In the Light white Paper of Polkadot
+- Community appeal/Support from Polkadot investors
+
+Based on the above characteristics, I am more optimistic with:
+
+Acala, Phala, Edgeware, Kilt, Chainlink, Polymath
+
+## What changes will bring to Polkadot ecosystem after more projects join the Substrate Builders Program?
+
+Phala joined the Substrate Builders Program when we went to Berlin last December to attend the Sub0.1 developer Meetup at Parity. Parity recommended the Substrate Builder Program in the activity.
+
+Since we ourselves were already developing Phala parachains using Substrate, we encountered the same documentation, defects, design ideas, and other issues that developers encountered. Parity was a big company and had a lot of PR to deal with every day, so they wanted to pick some typical builders and focus on sorting out problems, solving problems, and improving the overall project efficiency.
+
+In Substrate Builder Program, the biggest help provided by Parity included:
+
+- Provide core engineers to answer questions almost in real time. Developers generally enjoy the same response efficiency as customers in technical communication
+- Provide a specialist to follow up on the project. Including project progress, market plan and technical issues, we will communicate and propose requirements on a regular basis.
+- Provide information on Polkadot, Substrate, Kusama's primary development schedule, etc
+- Resource support, including activity resources, market resources, communication resources for new projects of Polkadot Ecology, etc
+
+
+
 
 # W3A
 
